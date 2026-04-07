@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Version AI | Websites With Taste</title>
+    <meta
+      name="description"
+      content="Version AI helps people shape websites around taste, intent, and niche before a single layout is generated."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Space+Grotesk:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="site-header">
+        <a class="brand" href="#top">Version AI</a>
+        <nav class="site-nav">
+          <a href="#features">Taste</a>
+          <a href="#process">Flow</a>
+          <a href="#demo">Preview</a>
+        </nav>
+        <a class="button button-ghost" href="page-one.html">Start With Page One</a>
+      </header>
+
+      <main id="top">
+        <section class="hero">
+          <div class="hero-copy">
+            <p class="eyebrow">Websites shaped by taste</p>
+            <h1>Give the AI your vibe before it gives you a website.</h1>
+            <p class="hero-text">
+              Version AI starts with your taste, your niche, and your reason
+              for building. Then it turns that personality into a website plan
+              that feels chosen instead of generic.
+            </p>
+            <div class="hero-actions">
+              <a class="button" href="page-one.html">Begin Page One</a>
+              <a class="button button-secondary" href="#demo">See A Styled Preview</a>
+            </div>
+            <ul class="hero-stats">
+              <li><strong>Taste-led</strong><span>before layout generation</span></li>
+              <li><strong>Persona-aware</strong><span>goal, color, and niche first</span></li>
+              <li><strong>Launchable</strong><span>copy, palette, and structure</span></li>
+            </ul>
+          </div>
+
+          <div class="hero-card">
+            <div class="card-window">
+              <div class="window-bar">
+                <span></span><span></span><span></span>
+              </div>
+              <div class="prompt-panel">
+                <p class="panel-label">Page One Reads The Person</p>
+                <p class="prompt-text">
+                  "I want a calm education website in lavender tones that feels
+                  warm, smart, and quietly premium."
+                </p>
+              </div>
+              <div class="result-panel">
+                <div class="result-chip">Persona loaded</div>
+                <div class="result-chip">Palette ready</div>
+                <div class="result-chip">Structure mapped</div>
+                <div class="result-preview">
+                  <div class="preview-nav"></div>
+                  <div class="preview-hero"></div>
+                  <div class="preview-grid">
+                    <span></span><span></span><span></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="feature-strip" id="features">
+          <article>
+            <h2>Starts with identity</h2>
+            <p>Before the generator writes anything, it asks who the website is for and what it should feel like.</p>
+          </article>
+          <article>
+            <h2>Builds around taste</h2>
+            <p>Color systems, tone, and visual direction are treated as inputs, not decoration added at the end.</p>
+          </article>
+          <article>
+            <h2>Guides the draft</h2>
+            <p>What comes out feels less like random AI output and more like an early creative direction with intent.</p>
+          </article>
+        </section>
+
+        <section class="process" id="process">
+          <div class="section-heading">
+            <p class="eyebrow">The Flow</p>
+            <h2>Three moves from instinct to website direction</h2>
+          </div>
+          <div class="steps">
+            <article class="step">
+              <span class="step-number">01</span>
+              <h3>Answer Page One</h3>
+              <p>Share why you are building, what colors pull you in, and which niche you belong to.</p>
+            </article>
+            <article class="step">
+              <span class="step-number">02</span>
+              <h3>Generate a point of view</h3>
+              <p>The AI turns those answers into names, palettes, layouts, and a first website direction with personality.</p>
+            </article>
+            <article class="step">
+              <span class="step-number">03</span>
+              <h3>Refine from something real</h3>
+              <p>Instead of editing a generic draft, you begin from a direction that already feels personally chosen.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="demo" id="demo">
+          <div class="section-heading">
+            <p class="eyebrow">Preview Shift</p>
+            <h2>Watch the website personality change with the use case</h2>
+          </div>
+          <div class="demo-panel">
+            <div class="demo-buttons" role="tablist" aria-label="Website goals">
+              <button class="demo-toggle is-active" data-demo="startup" type="button">Startup</button>
+              <button class="demo-toggle" data-demo="portfolio" type="button">Portfolio</button>
+              <button class="demo-toggle" data-demo="store" type="button">Store</button>
+            </div>
+            <div class="demo-output" aria-live="polite">
+              <p class="demo-kicker" id="demo-kicker">Fast launch plan</p>
+              <h3 id="demo-title">For startups, Version AI builds a sharp conversion-focused homepage.</h3>
+              <p id="demo-copy">
+                Expect a confident hero, social proof, product highlights, and a signup CTA
+                designed to get an MVP in front of users quickly.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section class="generator" id="generator">
+          <div class="section-heading">
+            <p class="eyebrow">Generator</p>
+            <h2>Once the AI understands your taste, let it sketch the first version</h2>
+          </div>
+          <div class="persona-banner" id="persona-banner" hidden>
+            <p class="eyebrow">AI Persona Loaded</p>
+            <p id="persona-summary">
+              Version AI is using your onboarding answers to shape this generator.
+            </p>
+          </div>
+          <div class="generator-panel">
+            <form class="generator-form" id="generator-form">
+              <label for="idea">What are you building?</label>
+              <textarea
+                id="idea"
+                name="idea"
+                rows="5"
+                placeholder="Example: A clean website for a freelance designer who helps startups with branding."
+              ></textarea>
+
+              <label for="tone">Choose a tone</label>
+              <select id="tone" name="tone">
+                <option value="bold">Bold</option>
+                <option value="professional">Professional</option>
+                <option value="friendly">Friendly</option>
+              </select>
+
+              <label for="theme">Theme or color direction</label>
+              <input
+                id="theme"
+                name="theme"
+                type="text"
+                placeholder="Example: nature, luxury, minimal blue, sunset, dark tech"
+              />
+
+              <button class="button" type="submit">Generate Website Plan</button>
+            </form>
+
+            <div class="generator-result" aria-live="polite">
+              <p class="demo-kicker" id="generator-kicker">Instant blueprint</p>
+              <h3 id="generator-title">Your generated website plan will appear here.</h3>
+              <p id="generator-summary-lead">
+                Add a short description of the business and Version AI will sketch a homepage direction,
+                suggested sections, and a starter headline.
+              </p>
+              <div class="generator-visual">
+                <span>How it could look</span>
+                <textarea id="generator-visual" rows="4" readonly>A calm modern layout with strong typography, soft cards, and a hero section that immediately explains the product.</textarea>
+              </div>
+              <div class="generator-palettes">
+                <span>Color variants</span>
+                <div class="palette-grid">
+                  <article class="palette-card is-active" data-palette-index="0">
+                    <p class="palette-name" id="palette-name-1">Forest Calm</p>
+                    <div class="palette-swatches">
+                      <span id="palette-1-color-1"></span>
+                      <span id="palette-1-color-2"></span>
+                      <span id="palette-1-color-3"></span>
+                    </div>
+                    <p class="palette-hex" id="palette-1-hex">#1F4D3A · #6BAA75 · #EAF4EA</p>
+                  </article>
+                  <article class="palette-card" data-palette-index="1">
+                    <p class="palette-name" id="palette-name-2">Moss Light</p>
+                    <div class="palette-swatches">
+                      <span id="palette-2-color-1"></span>
+                      <span id="palette-2-color-2"></span>
+                      <span id="palette-2-color-3"></span>
+                    </div>
+                    <p class="palette-hex" id="palette-2-hex">#355E3B · #A7C957 · #F5F7ED</p>
+                  </article>
+                  <article class="palette-card" data-palette-index="2">
+                    <p class="palette-name" id="palette-name-3">Evergreen Glow</p>
+                    <div class="palette-swatches">
+                      <span id="palette-3-color-1"></span>
+                      <span id="palette-3-color-2"></span>
+                      <span id="palette-3-color-3"></span>
+                    </div>
+                    <p class="palette-hex" id="palette-3-hex">#0F3D2E · #4CAF6D · #DFF3E4</p>
+                  </article>
+                </div>
+              </div>
+              <div class="generator-preview-box">
+                <span>Live color preview</span>
+                <div class="mini-site-preview" id="mini-site-preview">
+                  <div class="mini-browser">
+                    <span></span><span></span><span></span>
+                  </div>
+                  <div class="mini-nav">
+                    <div class="mini-logo"></div>
+                    <div class="mini-nav-links">
+                      <span></span><span></span><span></span>
+                    </div>
+                  </div>
+                  <div class="mini-hero">
+                    <div class="mini-hero-copy">
+                      <div class="mini-kicker"></div>
+                      <div class="mini-heading"></div>
+                      <div class="mini-text"></div>
+                      <div class="mini-button"></div>
+                    </div>
+                    <div class="mini-card"></div>
+                  </div>
+                  <div class="mini-sections">
+                    <span></span><span></span><span></span>
+                  </div>
+                </div>
+              </div>
+              <div class="generator-showcase">
+                <div class="showcase-header">
+                  <span>Expanded website preview</span>
+                  <button class="button button-secondary showcase-button" id="open-preview-modal" type="button">Open big preview</button>
+                </div>
+                <div class="preview-editor">
+                  <div class="preview-editor-grid">
+                    <label>
+                      <span>Website name</span>
+                      <input id="preview-edit-name" type="text" value="Northstar Studio" />
+                    </label>
+                    <label>
+                      <span>CTA button</span>
+                      <input id="preview-edit-cta" type="text" value="Start your first version" />
+                    </label>
+                    <label class="preview-editor-wide">
+                      <span>Headline</span>
+                      <input id="preview-edit-headline" type="text" value="A sharp landing page starts with a clearer prompt." />
+                    </label>
+                    <label class="preview-editor-wide">
+                      <span>Visual direction</span>
+                      <textarea id="preview-edit-summary" rows="3">A calm modern layout with strong typography, soft cards, and a hero section that immediately explains the product.</textarea>
+                    </label>
+                    <label class="preview-editor-wide">
+                      <span>Preview sections</span>
+                      <textarea id="preview-edit-sections" rows="3">Hero, proof, services, testimonials, contact</textarea>
+                    </label>
+                    <label class="preview-editor-wide">
+                      <span>Hero image URL</span>
+                      <input id="preview-edit-image-url" type="url" placeholder="https://example.com/hero-image.jpg" />
+                    </label>
+                    <label class="preview-editor-wide">
+                      <span>Or upload hero image</span>
+                      <input id="preview-edit-image-file" type="file" accept="image/*" />
+                    </label>
+                    <label>
+                      <span>Box 1 text</span>
+                      <input id="preview-edit-box-1" type="text" value="Fast launch from your own style" />
+                    </label>
+                    <label>
+                      <span>Box 2 text</span>
+                      <input id="preview-edit-box-2" type="text" value="Make the offer clear in seconds" />
+                    </label>
+                    <label class="preview-editor-wide">
+                      <span>Box 3 text</span>
+                      <input id="preview-edit-box-3" type="text" value="Give visitors one strong next step" />
+                    </label>
+                  </div>
+                </div>
+                <div class="full-site-preview" id="full-site-preview">
+                  <div class="full-browser">
+                    <span></span><span></span><span></span>
+                  </div>
+                  <div class="full-nav">
+                    <p class="full-brand" id="preview-site-name">Northstar Studio</p>
+                    <div class="full-nav-links">
+                      <span>Home</span>
+                      <span>About</span>
+                      <span>Contact</span>
+                    </div>
+                  </div>
+                  <div class="full-hero">
+                    <div class="full-hero-copy">
+                      <p class="full-kicker">Website Direction</p>
+                      <h3 id="preview-site-headline">A sharp landing page starts with a clearer prompt.</h3>
+                      <p id="preview-site-summary">
+                        A calm modern layout with strong typography, soft cards, and a hero section that immediately explains the product.
+                      </p>
+                      <button class="full-preview-button" id="preview-site-cta" type="button">Start your first version</button>
+                    </div>
+                    <div class="full-hero-panel">
+                      <img class="preview-hero-image" id="preview-site-image" alt="Website hero visual preview" />
+                      <div class="full-panel-top"></div>
+                      <div class="full-panel-chart"></div>
+                      <div class="full-panel-grid">
+                        <span></span><span></span><span></span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="full-feature-row" id="preview-sections-grid"></div>
+                </div>
+              </div>
+              <div class="generator-highlights">
+                <article class="highlight-card">
+                  <span>Website name</span>
+                  <input id="generator-name" type="text" value="Northstar Studio" />
+                </article>
+                <article class="highlight-card">
+                  <span>Headline</span>
+                  <textarea id="generator-headline" rows="2">A sharp landing page starts with a clearer prompt.</textarea>
+                </article>
+              </div>
+              <div class="generator-grid">
+                <article>
+                  <span>Summary</span>
+                  <textarea id="generator-summary" rows="4">Add a short description of the business and Version AI will sketch a homepage direction, suggested sections, and a starter headline.</textarea>
+                </article>
+                <article>
+                  <span>Sections</span>
+                  <textarea id="generator-sections" rows="4">Hero, proof, services, testimonials, contact</textarea>
+                </article>
+                <article>
+                  <span>CTA</span>
+                  <input id="generator-cta" type="text" value="Start your first version" />
+                </article>
+              </div>
+              <div class="preview-decision">
+                <div class="preview-decision-copy">
+                  <p class="eyebrow">Next Step</p>
+                  <h3>Are you happy with this design direction?</h3>
+                  <p>
+                    If yes, Version AI will turn this into a full generated homepage. If not, tell it what feels off and it will revise the preview.
+                  </p>
+                </div>
+                <div class="preview-decision-actions">
+                  <button class="button" id="approve-design" type="button">Yes, generate website</button>
+                  <button class="button button-secondary" id="request-revision" type="button">No, I want changes</button>
+                </div>
+                <div class="revision-panel" id="revision-panel" hidden>
+                  <label for="revision-feedback">What feels off?</label>
+                  <textarea
+                    id="revision-feedback"
+                    rows="4"
+                    placeholder="Example: make it feel more premium, simplify the hero, and use softer colors."
+                  ></textarea>
+                  <div class="revision-actions">
+                    <button class="button" id="submit-revision" type="button">Fix this preview</button>
+                  </div>
+                </div>
+                <p class="revision-status" id="revision-status" aria-live="polite"></p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="cta" id="cta">
+          <div>
+            <p class="eyebrow">Start With Intent</p>
+            <h2>Open Page One and let the website begin with you, not a template.</h2>
+            <p class="support-copy">
+              Need help or found a problem? Reach me at
+              <a class="support-link" href="mailto:tithipalande2017@gmail.com">tithipalande2017@gmail.com</a>
+            </p>
+          </div>
+          <form class="signup-form">
+            <label for="email" class="sr-only">Email address</label>
+            <input id="email" type="email" placeholder="Enter your email" />
+            <button class="button" type="submit">Join the waitlist</button>
+          </form>
+        </section>
+      </main>
+    </div>
+
+    <div class="preview-modal" id="preview-modal" hidden>
+      <div class="preview-modal-backdrop" id="preview-modal-backdrop"></div>
+      <div class="preview-modal-panel" role="dialog" aria-modal="true" aria-labelledby="preview-modal-title">
+        <div class="preview-modal-header">
+          <div>
+            <p class="eyebrow">Live Preview</p>
+            <h2 id="preview-modal-title">See the website in a bigger view</h2>
+          </div>
+          <button class="button button-ghost preview-modal-close" id="close-preview-modal" type="button">Close</button>
+        </div>
+        <div class="preview-modal-body">
+          <div class="full-site-preview full-site-preview-modal" id="modal-site-preview">
+            <div class="full-browser">
+              <span></span><span></span><span></span>
+            </div>
+            <div class="full-nav">
+              <p class="full-brand" id="modal-site-name">Northstar Studio</p>
+              <div class="full-nav-links">
+                <span>Home</span>
+                <span>About</span>
+                <span>Contact</span>
+              </div>
+            </div>
+            <div class="full-hero">
+              <div class="full-hero-copy">
+                <p class="full-kicker">Website Direction</p>
+                <h3 id="modal-site-headline">A sharp landing page starts with a clearer prompt.</h3>
+                <p id="modal-site-summary">
+                  A calm modern layout with strong typography, soft cards, and a hero section that immediately explains the product.
+                </p>
+                <button class="full-preview-button" id="modal-site-cta" type="button">Start your first version</button>
+              </div>
+              <div class="full-hero-panel">
+                <img class="preview-hero-image" id="modal-site-image" alt="Website hero visual preview" />
+                <div class="full-panel-top"></div>
+                <div class="full-panel-chart"></div>
+                <div class="full-panel-grid">
+                  <span></span><span></span><span></span>
+                </div>
+              </div>
+            </div>
+            <div class="full-feature-row" id="modal-sections-grid"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
